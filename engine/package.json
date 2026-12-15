@@ -2,6 +2,7 @@
   "name": "hefest-engine",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Hefest render engine: Remotion (2D) + React Three Fiber (3D) + Sculta (3D geometry).",
   "type": "module",
   "engines": {

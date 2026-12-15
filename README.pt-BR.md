@@ -12,7 +12,7 @@
   <img alt="9:16 primeiro" src="https://img.shields.io/badge/formato-9%3A16%20primeiro-FFB23F?style=flat-square&labelColor=0A0A0C">
   <img alt="Remotion · HyperFrames" src="https://img.shields.io/badge/2D-Remotion%20%C2%B7%20HyperFrames-8B9099?style=flat-square&labelColor=0A0A0C">
   <img alt="three.js · R3F · Sculta" src="https://img.shields.io/badge/3D-three.js%20%C2%B7%20R3F%20%C2%B7%20Sculta-8B9099?style=flat-square&labelColor=0A0A0C">
-  <!-- TODO: badge de licença quando a licença for escolhida -->
+  <a href="LICENSE"><img alt="Licença: MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-8B9099?style=flat-square&labelColor=0A0A0C"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a></p>
