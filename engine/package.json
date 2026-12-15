@@ -1,0 +1,56 @@
+{
+  "name": "hefest-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hefest render engine: Remotion (2D) + React Three Fiber (3D) + Sculta (3D geometry).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "models": "node tools/build-models.mjs",
+    "render": "node tools/render.mjs",
+    "audit": "node tools/audit.mjs",
+    "forge": "npm run models && npm run audio && node tools/render.mjs forge-01 && node tools/audit.mjs forge-01 75 150 240",
+    "typecheck": "tsc --noEmit",
+    "doctor": "node tools/doctor.mjs",
+    "sfx": "node tools/audio/earshot.mjs",
+    "sfx:setup": "node tools/audio/earshot.mjs setup",
+    "sfx:eleven": "node tools/audio/elevenlabs-sfx.mjs",
+    "openverse": "node tools/audio/openverse.mjs",
+    "audio": "node tools/build-audio.mjs",
+    "setup": "npm install && npm run models && npm run audio && npm run doctor"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/layout-utils": "4.0.549",
+    "@remotion/motion-blur": "4.0.549",
+    "@remotion/noise": "4.0.549",
+    "@remotion/paths": "4.0.549",
+    "@remotion/shapes": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "flubber": "0.4.2",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "sculta-3d": "0.4.6",
+    "three": "0.187.0",
+    "three-gpu-pathtracer": "0.0.28",
+    "three-mesh-bvh": "0.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.3",
+    "@types/three": "0.187.0",
+    "typescript": "7.0.2"
+  },
+  "overrides": {
+    "three-mesh-bvh": "0.10.1"
+  }
+}

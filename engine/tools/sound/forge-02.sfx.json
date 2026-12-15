@@ -1,0 +1,10 @@
+{
+  "impact": {"desc": "a heavy drop of molten metal hitting a steel floor, thick splash with a short sizzle", "dur": 1.4},
+  "whoosh": {"desc": "a fast airy whoosh for a transition, smooth, no tonal hum", "dur": 0.9},
+  "dive": {"desc": "a deep cinematic whoosh that rushes forward into a sub bass drop", "dur": 1.2},
+  "rise": {"desc": "heavy steel slabs rising and locking into place, low mechanical clunk", "dur": 1.0},
+  "melt": {"desc": "viscous liquid metal melting and dripping, slow gooey drips", "dur": 1.2},
+  "plop": {"desc": "a single heavy liquid drop falling into a pool, deep plop with ripple", "dur": 1.0},
+  "ting": {"desc": "a bright short metallic anvil ting, clean ring", "dur": 1.0},
+  "quench": {"desc": "red hot steel quenched in water, sharp hiss fading out", "dur": 1.6}
+}

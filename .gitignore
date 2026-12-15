@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Render output and logs
+engine/out/
+*.log
+
+# Secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Local pilot renders
+/forge-*-pilot.mp4
+/forge-*-styleframes.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+.venv/
+venv/
