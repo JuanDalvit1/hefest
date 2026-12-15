@@ -49,18 +49,6 @@ O Hefest herda o nome e o padrão dele: **Hefesto nunca forja coisas ruins.**
 
 </details>
 
-<details>
-<summary><b>Roadmap</b></summary>
-<br>
-
-- [x] Doutrina e rubrica de qualidade
-- [ ] Base de conhecimento (em andamento)
-- [ ] Primeira peça completa aprovada no portão
-- [ ] Demos públicas
-- [ ] Primeira versão
-
-</details>
-
 <p align="center">
   <br>
   <img src="assets/brand/logo/hefest-mark-256.webp" alt="" width="40"><br>

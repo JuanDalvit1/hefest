@@ -49,18 +49,6 @@ Hefest takes his name and his standard: **Hephaestus never forges bad things.**
 
 </details>
 
-<details>
-<summary><b>Roadmap</b></summary>
-<br>
-
-- [x] Doctrine and quality rubric
-- [ ] Knowledge base (in progress)
-- [ ] First end-to-end piece through the gate
-- [ ] Public demos
-- [ ] First release
-
-</details>
-
 <p align="center">
   <br>
   <img src="assets/brand/logo/hefest-mark-256.webp" alt="" width="40"><br>
