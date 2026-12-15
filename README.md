@@ -17,8 +17,6 @@
 
 <p align="center"><a href="README.pt-BR.md">Português</a></p>
 
-<!-- TODO: hero demo. A 9:16 piece forged by Hefest, as a GIF or MP4, centered here. Do not ship a mock. -->
-
 <p align="center">
   <img src="assets/brand/readme/card-cuts.webp" alt="Law 01, invisible cuts: every cut has a bridge. No hard cuts, no template transitions. One object becomes the next." width="100%">
 </p>
@@ -38,14 +36,6 @@
 <p align="center">
   <img src="assets/brand/readme/card-director.webp" alt="Law 02, the forge decides: one piece, no drafts. Every creative call is made before delivery, explained in a short director's note." width="100%">
 </p>
-
-## Quick start
-
-> **TODO:** lands with the first release.
-
-```bash
-# TODO
-```
 
 <details>
 <summary><b>Why Hephaestus</b></summary>

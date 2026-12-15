@@ -17,8 +17,6 @@
 
 <p align="center"><a href="README.md">English</a></p>
 
-<!-- TODO: demo principal. Uma peça 9:16 forjada pelo Hefest, em GIF ou MP4, centralizada aqui. Nada de mock. -->
-
 <p align="center">
   <img src="assets/brand/readme/card-cuts.webp" alt="Lei 01, cortes invisíveis: todo corte tem uma ponte. Sem corte seco nem transição de template. Um objeto vira o próximo." width="100%">
 </p>
@@ -38,14 +36,6 @@
 <p align="center">
   <img src="assets/brand/readme/card-director.webp" alt="Lei 02, a forja decide: uma peça, nenhum rascunho. Toda decisão criativa é tomada antes da entrega e explicada numa nota curta de direção." width="100%">
 </p>
-
-## Como começar
-
-> **TODO:** chega com a primeira versão.
-
-```bash
-# TODO
-```
 
 <details>
 <summary><b>Por que Hefesto</b></summary>
